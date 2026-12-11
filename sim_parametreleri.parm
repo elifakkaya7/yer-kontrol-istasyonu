@@ -1,0 +1,4 @@
+# sim_baslat.sh tarafından simülasyona yüklenen ek parametreler.
+# İniş (AUTOLAND/LAND) tamamlanınca motoru otomatik kilitleme (varsayılan 20 sn).
+# 0 = kilitleme; DISARM'ı operatör YKİ'den kendisi yapar.
+LAND_DISARMDELAY 0
